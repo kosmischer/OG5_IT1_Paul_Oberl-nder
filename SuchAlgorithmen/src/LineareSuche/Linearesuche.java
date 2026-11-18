@@ -28,7 +28,7 @@ public class Linearesuche {
 		for(int i = 0; i < a.length; i++)
 			
 			if(a[i] == gesuchteZahl)
-				System.out.println(i);
+				System.out.println("Anzahl Durchläufe: " + i);
 		System.out.println("Zahl: " + gesuchteZahl);
 		System.out.println(System.currentTimeMillis() - time + "ms");
 		

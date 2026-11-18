@@ -18,29 +18,27 @@ public class Interpolationssuche {
 	}
 	
 	
-	public static int suche (int listenGroesse, long gesuchteZahl, long[] liste) {
+	public static int suche (int listenGroesse, long gesuchteZahl, long[] a) {
 		int von = 0;
 		int bis = listenGroesse-1;
 		int x = 0;
-		long y = gesuchteZahl;
-		long[] a = liste;
 		int zähler=0;
 		while(true) {
 			zähler++;
 			if(a[von]<a[bis]) {
-				x = (int) (von+((bis-von)*((y-a[von])/(a[bis]-a[von]))));
-				if(y == a[x]) {
+				x = (int) (von+((bis-von)*((gesuchteZahl-a[von])/(a[bis]-a[von]))));
+				if(gesuchteZahl == a[x]) {
 					System.out.println("Anzahl durchläufe: " + zähler);
 					return x;
 				}
-				else if(y<a[x]) {
+				else if(gesuchteZahl<a[x]) {
 					von = x-1;
 				}
 				else {
 					bis = x+1;
 				}
 			}
-			else if(y==a[von]) {
+			else if(gesuchteZahl==a[von]) {
 				System.out.println("Anzahl durchläufe: " + zähler);
 				return von;
 			}
