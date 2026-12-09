@@ -22,7 +22,12 @@ public class MiniMath {
 	 * @return 2^n 
 	 */
 	public static int berechneZweiHoch(int n){
-		return 0;
+		if(n==0) {
+			return 1;
+		}
+		else {
+			return
+		}
 	}
 	
 	/**
