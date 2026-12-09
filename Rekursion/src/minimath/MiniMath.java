@@ -8,7 +8,12 @@ public class MiniMath {
 	 * @return n!
 	 */
 	public static int berechneFakultaet(int n){
-		return 0;
+		if(n==1) {
+			return 1;
+		}
+		else {
+			return n*berechneFakultaet(n-1);
+		}
 	}
 	
 	/**
