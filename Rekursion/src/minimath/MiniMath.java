@@ -26,7 +26,7 @@ public class MiniMath {
 			return 1;
 		}
 		else {
-			return
+			return 2*berechneZweiHoch(n-1);
 		}
 	}
 	
